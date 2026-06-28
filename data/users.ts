@@ -1,0 +1,6 @@
+export const Users = {
+  admin: {
+    username: process.env.ADMIN_USERNAME ?? 'Admin',
+    password: process.env.ADMIN_PASSWORD ?? 'admin123',
+  },
+} as const;
